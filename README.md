@@ -178,7 +178,7 @@ A responsive student support platform designed to help students access resources
 
 `HTML` • `CSS` • `JavaScript`
 
-🔗 **Live Demo:** https://institute-managementt-system.netlify.app
+🔗 **Live Demo:** https://jsolutionclasses.netlify.app/
 
 📂 **Repository:** https://github.com/murlimanohar7041-cloud/institute-management-system
 
